@@ -1,0 +1,18 @@
+#ex3_one,#ex3_two
+{
+    height:200px;
+    width:1000px;
+}
+#ex3_one
+{
+    background-color: aqua;
+}
+#ex3_two
+{
+    background-color: blueviolet;
+}
+#ex3_element
+{
+    cursor: pointer;
+    background-color: red;
+}
