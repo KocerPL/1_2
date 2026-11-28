@@ -71,5 +71,5 @@ function dropListener(event)
 
 ex3_two.addEventListener("drop",dropListener);
 ex3_two.addEventListener("dragover",dragOverListener );
-//ex3_one.addEventListener("drop",dropListener);
-//ex3_one.addEventListener("dragover",dragOverListener );
+ex3_one.addEventListener("drop",dropListener);
+ex3_one.addEventListener("dragover",dragOverListener );
